@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>J.A.R.V.I.S</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #030d18;
+      --accent: #00e5ff;
+      --accent-glow: rgba(0,229,255,0.3);
+      --text: #c8f0ff;
+      --dim: #2a5a7a;
+      --mono: 'JetBrains Mono', monospace;
+      --sans: 'Syne', sans-serif;
+    }
+    html, body {
+      background: radial-gradient(ellipse at center, #071a2e 0%, #030d18 70%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--sans);
+      color: var(--text);
+      overflow: hidden;
+      user-select: none;
+    }
+    .status-bar {
+      position: fixed; top: 24px; left: 50%; transform: translateX(-50%);
+      display: flex; align-items: center; gap: 10px;
+      font-family: var(--mono); font-size: 10px; letter-spacing: 0.25em;
+      color: var(--dim); text-transform: uppercase;
+    }
+    .status-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--accent); box-shadow: 0 0 8px var(--accent);
+      animation: blink 2s infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.2} }
+    .transcript {
+      position: fixed; top: 58px; left: 50%; transform: translateX(-50%);
+      width: 90%; max-width: 540px; text-align: center;
+      font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em;
+      color: var(--accent); opacity: 0.75; min-height: 18px;
+    }
+    .hud {
+      position: relative; width: 420px; height: 420px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    canvas#hud-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .hud-center {
+      position: relative; z-index: 10;
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .hud-title {
+      font-family: var(--sans); font-size: 20px; font-weight: 800;
+      letter-spacing: 0.3em; color: var(--accent);
+      text-shadow: 0 0 20px var(--accent), 0 0 40px var(--accent-glow);
+      text-transform: uppercase;
+    }
+    .hud-status {
+      font-family: var(--mono); font-size: 9px;
+      letter-spacing: 0.3em; color: var(--dim); text-transform: uppercase;
+    }
+    .response-box {
+      position: fixed; bottom: 108px; left: 50%; transform: translateX(-50%);
+      width: 90%; max-width: 560px; text-align: center;
+      font-family: var(--sans); font-size: 14px; line-height: 1.7;
+      color: var(--text); opacity: 0; transition: opacity 0.4s;
+      max-height: 100px; overflow-y: auto; scrollbar-width: none;
+    }
+    .response-box.visible { opacity: 1; }
+    .controls {
+      position: fixed; bottom: 36px; left: 50%; transform: translateX(-50%);
+      display: flex; gap: 20px; align-items: flex-end;
+    }
+    .ctrl-wrap { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+    .ctrl-btn {
+      width: 48px; height: 48px; border-radius: 50%;
+      border: 1px solid var(--dim); background: rgba(0,229,255,0.04);
+      color: var(--dim); display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 18px; transition: all 0.2s;
+    }
+    .ctrl-btn:hover { border-color: var(--accent); color: var(--accent); background: rgba(0,229,255,0.1); box-shadow: 0 0 16px var(--accent-glow); }
+    .ctrl-btn.active { border-color: var(--accent); color: var(--accent); box-shadow: 0 0 20px var(--accent-glow); background: rgba(0,229,255,0.08); }
+    .ctrl-btn.muted { border-color: #ff4444; color: #ff4444; background: rgba(255,68,68,0.06); }
+    .ctrl-label { font-family: var(--mono); font-size: 8px; letter-spacing: 0.2em; color: var(--dim); text-transform: uppercase; }
+    .clock { position: fixed; top: 24px; right: 32px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.15em; color: var(--dim); }
+    body::after {
+      content: ''; position: fixed; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(0,229,255,0.1), transparent);
+      animation: scan 8s linear infinite; pointer-events: none;
+    }
+    @keyframes scan { from{top:0} to{top:100vh} }
+    @media (max-width: 480px) {
+      .hud { width: 300px; height: 300px; }
+      .hud-title { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="status-bar">
+  <div class="status-dot"></div>
+  <span id="statusText">INITIALIZING</span>
+</div>
+
+<div class="transcript" id="transcript"></div>
+
+<div class="hud">
+  <canvas id="hud-canvas" width="420" height="420"></canvas>
+  <div class="hud-center">
+    <div class="hud-title">J.A.R.V.I.S</div>
+    <div class="hud-status" id="hudStatus">STANDBY</div>
+  </div>
+</div>
+
+<div class="response-box" id="responseBox"></div>
+
+<div class="controls">
+  <div class="ctrl-wrap">
+    <button class="ctrl-btn active" id="muteBtn">🎙️</button>
+    <div class="ctrl-label">Mic</div>
+  </div>
+  <div class="ctrl-wrap">
+    <button class="ctrl-btn active" id="speakBtn">🔊</button>
+    <div class="ctrl-label">Voice</div>
+  </div>
+  <div class="ctrl-wrap">
+    <button class="ctrl-btn" id="stopBtn">⏹</button>
+    <div class="ctrl-label">Stop</div>
+  </div>
+</div>
+
+<div class="clock" id="clock"></div>
+
+<script>
+// CLOCK
+function tick() {
+  const n = new Date();
+  document.getElementById('clock').textContent =
+    String(n.getHours()).padStart(2,'0')+':'+String(n.getMinutes()).padStart(2,'0')+':'+String(n.getSeconds()).padStart(2,'0');
+}
+setInterval(tick,1000); tick();
+
+// HUD
+const canvas = document.getElementById('hud-canvas');
+const ctx = canvas.getContext('2d');
+const W=canvas.width, H=canvas.height, CX=W/2, CY=H/2;
+let hudMode='idle';
+let r1=0,r2=0,r3=0;
+
+function drawHUD() {
+  requestAnimationFrame(drawHUD);
+  ctx.clearRect(0,0,W,H);
+  const t=Date.now()/1000;
+  const g = hudMode==='idle'?0.25:hudMode==='listening'?0.85:hudMode==='thinking'?0.55:0.75;
+  const spd = hudMode==='idle'?0.003:hudMode==='listening'?0.014:hudMode==='thinking'?0.008:0.006;
+  r1+=spd; r2-=spd*0.65; r3+=spd*0.38;
+
+  // outer faint ring
+  ring(CX,CY,196,1,`rgba(0,229,255,${g*0.12})`);
+  dashes(CX,CY,191,90,2.5,g*0.35,r1);
+  dashes(CX,CY,189,45,1.2,g*0.2,-r1*0.6);
+
+  // ring 3
+  ring(CX,CY,175,1.5,`rgba(0,229,255,${g*0.45})`);
+  arcs(CX,CY,175,10,g*0.65,r3);
+
+  // ring 2
+  ring(CX,CY,152,1,`rgba(0,229,255,${g*0.3})`);
+  dashes(CX,CY,150,110,1.8,g*0.45,r2);
+
+  // ring 1
+  ring(CX,CY,128,2,`rgba(0,229,255,${g*0.6})`, `rgba(0,229,255,${g*0.035})`);
+  arcs(CX,CY,128,6,g*0.9,r1*1.5);
+
+  // bars around core
+  bars(g,t);
+
+  // core glow
+  const cg=ctx.createRadialGradient(CX,CY,0,CX,CY,60);
+  cg.addColorStop(0,`rgba(0,229,255,${g*0.1})`); cg.addColorStop(1,'transparent');
+  ctx.fillStyle=cg; ctx.beginPath(); ctx.arc(CX,CY,60,0,Math.PI*2); ctx.fill();
+  ring(CX,CY,63,1,`rgba(0,229,255,${g*0.5})`);
+
+  // listening pulse
+  if(hudMode==='listening'){
+    const p=(Math.sin(t*5)*0.5+0.5);
+    const pg=ctx.createRadialGradient(CX,CY,50,CX,CY,135);
+    pg.addColorStop(0,`rgba(0,229,255,${p*0.07})`); pg.addColorStop(1,'transparent');
+    ctx.fillStyle=pg; ctx.beginPath(); ctx.arc(CX,CY,135,0,Math.PI*2); ctx.fill();
+  }
+}
+
+function ring(x,y,r,lw,stroke,fill) {
+  ctx.beginPath(); ctx.arc(x,y,r,0,Math.PI*2);
+  if(fill){ctx.fillStyle=fill;ctx.fill();}
+  ctx.strokeStyle=stroke; ctx.lineWidth=lw; ctx.stroke();
+}
+
+function dashes(x,y,r,count,lw,alpha,off) {
+  ctx.strokeStyle=`rgba(0,229,255,${alpha})`; ctx.lineWidth=lw;
+  for(let i=0;i<count;i++){
+    const a=(i/count)*Math.PI*2+off;
+    const len=i%5===0?0.065:0.02;
+    ctx.beginPath(); ctx.arc(x,y,r,a,a+len); ctx.stroke();
+  }
+}
+
+function arcs(x,y,r,count,alpha,off) {
+  for(let i=0;i<count;i++){
+    const a=(i/count)*Math.PI*2+off;
+    const len=Math.PI*2/count*0.5;
+    const grd=ctx.createLinearGradient(
+      x+Math.cos(a)*r,y+Math.sin(a)*r,
+      x+Math.cos(a+len)*r,y+Math.sin(a+len)*r
+    );
+    grd.addColorStop(0,'rgba(0,229,255,0)');
+    grd.addColorStop(0.5,`rgba(0,229,255,${alpha})`);
+    grd.addColorStop(1,'rgba(0,229,255,0)');
+    ctx.strokeStyle=grd; ctx.lineWidth=3;
+    ctx.beginPath(); ctx.arc(x,y,r,a,a+len); ctx.stroke();
+  }
+}
+
+function bars(alpha,t) {
+  const n=64, r=90;
+  for(let i=0;i<n;i++){
+    const angle=(i/n)*Math.PI*2-Math.PI/2;
+    let h;
+    if(hudMode==='listening') h=(Math.sin(t*6+i*0.3)*0.5+0.5)*24+3;
+    else if(hudMode==='thinking') h=(Math.sin(t*3+i*0.5)*0.5+0.5)*16+2;
+    else if(hudMode==='speaking') h=(Math.sin(t*8+i*0.4)*0.5+0.5)*28+2;
+    else h=(Math.sin(t*1.5+i*0.2)*0.5+0.5)*5+1;
+    const x1=CX+Math.cos(angle)*r, y1=CY+Math.sin(angle)*r;
+    const x2=CX+Math.cos(angle)*(r+h), y2=CY+Math.sin(angle)*(r+h);
+    ctx.strokeStyle=`rgba(0,229,255,${alpha*0.8})`;
+    ctx.lineWidth=2; ctx.shadowColor=`rgba(0,229,255,${alpha*0.4})`; ctx.shadowBlur=3;
+    ctx.beginPath(); ctx.moveTo(x1,y1); ctx.lineTo(x2,y2); ctx.stroke();
+    ctx.shadowBlur=0;
+  }
+}
+drawHUD();
+
+// STATE
+function setStatus(mode,label){
+  hudMode=mode;
+  document.getElementById('hudStatus').textContent=label;
+  document.getElementById('statusText').textContent=label;
+}
+
+// VOICE OUT
+let voiceOn=true;
+document.getElementById('speakBtn').addEventListener('click',()=>{
+  voiceOn=!voiceOn;
+  const btn=document.getElementById('speakBtn');
+  btn.textContent=voiceOn?'🔊':'🔇';
+  btn.className=`ctrl-btn ${voiceOn?'active':'muted'}`;
+  if(!voiceOn) window.speechSynthesis?.cancel();
+});
+
+document.getElementById('stopBtn').addEventListener('click',()=>{
+  window.speechSynthesis?.cancel();
+  setStatus('listening','LISTENING');
+});
+
+function speak(text){
+  if(!voiceOn||!window.speechSynthesis){setStatus('listening','LISTENING');return;}
+  window.speechSynthesis.cancel();
+  const clean=text.replace(/[*_`#>]/g,'');
+  const u=new SpeechSynthesisUtterance(clean);
+  u.rate=1.05; u.pitch=0.85; u.volume=1;
+  const vs=window.speechSynthesis.getVoices();
+  const v=vs.find(v=>v.name.includes('Daniel')||v.name.includes('Google UK')||v.name.includes('Alex')||v.lang==='en-US');
+  if(v) u.voice=v;
+  u.onstart=()=>setStatus('speaking','SPEAKING');
+  u.onend=()=>setStatus('listening','LISTENING');
+  u.onerror=()=>setStatus('listening','LISTENING');
+  window.speechSynthesis.speak(u);
+}
+
+// AI
+const history=[];
+const responseBox=document.getElementById('responseBox');
+const transcriptEl=document.getElementById('transcript');
+
+async function askJarvis(text){
+  setStatus('thinking','PROCESSING');
+  transcriptEl.textContent='> '+text;
+  responseBox.classList.remove('visible');
+  history.push({role:'user',content:text});
+  try{
+    const res=await fetch('https://api.anthropic.com/v1/messages',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        model:'claude-sonnet-4-6',
+        max_tokens:1000,
+        system:`You are JARVIS, an advanced AI assistant. Be concise, intelligent, calm and slightly formal. Address the user as "Sir". Keep responses short — 1-3 sentences max unless asked for more. Respond in the same language the user speaks.`,
+        messages:history
+      })
+    });
+    const data=await res.json();
+    const reply=data.content?.[0]?.text||'System error.';
+    history.push({role:'assistant',content:reply});
+    responseBox.textContent=reply;
+    responseBox.classList.add('visible');
+    speak(reply);
+  }catch(e){
+    setStatus('listening','LISTENING');
+    responseBox.textContent='Connection error, Sir.';
+    responseBox.classList.add('visible');
+  }
+}
+
+// MIC
+let micOn=false, recognition=null;
+const muteBtn=document.getElementById('muteBtn');
+
+function initRec(){
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  if(!SR){alert('Pakai Chrome ya sayang buat voice input!');return false;}
+  recognition=new SR();
+  recognition.continuous=true;
+  recognition.interimResults=true;
+  recognition.lang='id-ID';
+  let final='', silTimer=null;
+  recognition.onresult=(e)=>{
+    let interim=''; final='';
+    for(let i=e.resultIndex;i<e.results.length;i++){
+      if(e.results[i].isFinal) final+=e.results[i][0].transcript;
+      else interim+=e.results[i][0].transcript;
+    }
+    transcriptEl.textContent='> '+(final||interim);
+    if(final){
+      clearTimeout(silTimer);
+      silTimer=setTimeout(()=>{
+        if(final.trim()&&hudMode!=='speaking'&&hudMode!=='thinking'){
+          askJarvis(final.trim()); final='';
+        }
+      },700);
+    }
+  };
+  recognition.onend=()=>{ if(micOn&&hudMode!=='speaking'&&hudMode!=='thinking') try{recognition.start();}catch(e){} };
+  recognition.onerror=(e)=>{ if(e.error==='no-speech') return; if(micOn) setTimeout(()=>{try{recognition.start();}catch(e){}},1000); };
+  return true;
+}
+
+function startMic(){
+  if(!recognition && !initRec()) return;
+  micOn=true;
+  muteBtn.textContent='🎙️'; muteBtn.className='ctrl-btn active';
+  setStatus('listening','LISTENING');
+  try{recognition.start();}catch(e){}
+}
+
+function stopMic(){
+  micOn=false;
+  muteBtn.textContent='🔇'; muteBtn.className='ctrl-btn muted';
+  setStatus('idle','STANDBY');
+  try{recognition.stop();}catch(e){}
+}
+
+muteBtn.addEventListener('click',()=>{ if(micOn) stopMic(); else startMic(); });
+
+// Auto start
+setTimeout(()=>{ setStatus('idle','READY'); setTimeout(startMic,500); },600);
+
+window.speechSynthesis?.getVoices();
+window.speechSynthesis&&(window.speechSynthesis.onvoiceschanged=()=>window.speechSynthesis.getVoices());
+</script>
+</body>
+</html>
