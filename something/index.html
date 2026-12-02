@@ -1,0 +1,2823 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Selamat Ulang Tahun, Shakeela ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --bg-cream: #FFFDF7;
+      --bg-sun: #FFF6D6;
+      --bg-honey: #FFEAA7;
+
+      --gold-bright: #FFD43B;
+      --gold-rich: #F5B700;
+      --gold-deep: #B57A00;
+      --gold-soft: #FFF1B8;
+
+      --ink-main: #2A1F0A;
+      --ink-muted: #6F5A2E;
+      --ink-soft: #967E4C;
+
+      /* Crystal-Clear Light Liquid Glass (Zero Blur / Zero Frost) */
+      --lg-surface: rgba(255, 253, 246, 0.34);
+      --lg-pill-surface: rgba(255, 252, 240, 0.56);
+      --lg-shadow:
+        0 24px 60px rgba(175, 130, 20, 0.16),
+        0 6px 20px rgba(130, 95, 10, 0.08),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.96),
+        inset 0 -1.5px 2px rgba(255, 204, 51, 0.28);
+
+      --font-display: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-script: 'Caveat', cursive;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink-main);
+      background: linear-gradient(160deg, var(--bg-cream) 0%, var(--bg-sun) 48%, var(--bg-honey) 100%);
+      overflow: hidden;
+      user-select: none;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body.unlocked {
+      overflow-y: auto;
+      overflow-x: hidden;
+    }
+
+    /* =========================================================
+     LIGHT SUNLIT ATMOSPHERE & SOFT SPARKLES
+     ========================================================= */
+    .sunlit-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        linear-gradient(160deg, var(--bg-cream) 0%, var(--bg-sun) 50%, var(--bg-honey) 100%);
+    }
+
+    .sunlit-glows {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(ellipse 68% 48% at 12% 10%, rgba(255, 222, 105, 0.45), transparent 70%),
+        radial-gradient(ellipse 64% 52% at 88% 88%, rgba(255, 206, 70, 0.38), transparent 72%),
+        radial-gradient(ellipse 52% 40% at 86% 14%, rgba(255, 248, 214, 0.85), transparent 68%);
+    }
+
+    #sparkleField {
+      position: fixed;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .sparkle-dot {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      box-shadow: 0 0 10px 2px rgba(255, 205, 45, 0.55);
+      animation: twinkleLight linear infinite;
+    }
+
+    .sparkle-star {
+      position: absolute;
+      color: #E0A300;
+      opacity: 0.45;
+      text-shadow: 0 0 10px rgba(255, 212, 59, 0.65);
+      animation: twinkleLight linear infinite;
+      line-height: 1;
+    }
+
+    @keyframes twinkleLight {
+
+      0%,
+      100% {
+        opacity: 0.18;
+        transform: scale(0.8);
+      }
+
+      50% {
+        opacity: 0.78;
+        transform: scale(1.2);
+      }
+    }
+
+    /* =========================================================
+     CRYSTAL-CLEAR LIGHT LIQUID GLASS (ZERO BLUR)
+     ========================================================= */
+    .liquid-glass {
+      position: relative;
+      background:
+        radial-gradient(380px circle at var(--mx, 25%) var(--my, 16%),
+          rgba(255, 255, 255, 0.48),
+          rgba(255, 244, 196, 0.14) 48%,
+          transparent 72%),
+        var(--lg-surface);
+      -webkit-backdrop-filter: saturate(135%) contrast(1.03);
+      backdrop-filter: saturate(135%) contrast(1.03);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      box-shadow: var(--lg-shadow);
+      isolation: isolate;
+    }
+
+    html.lg-ready .liquid-glass {
+      backdrop-filter: url(#lg-card) saturate(140%) contrast(1.04) brightness(1.02);
+    }
+
+    .liquid-glass::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1.6px;
+      background: conic-gradient(from var(--rim-angle, 132deg) at 50% 50%,
+          rgba(255, 255, 255, 0.98) 0deg,
+          rgba(255, 224, 102, 0.8) 40deg,
+          rgba(255, 255, 255, 0.35) 105deg,
+          rgba(245, 183, 0, 0.2) 165deg,
+          rgba(255, 255, 255, 0.92) 215deg,
+          rgba(255, 212, 59, 0.6) 275deg,
+          rgba(255, 255, 255, 0.98) 360deg);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .liquid-glass::after {
+      content: "";
+      position: absolute;
+      inset: 1px;
+      border-radius: inherit;
+      background: linear-gradient(170deg,
+          rgba(255, 255, 255, 0.42) 0%,
+          rgba(255, 255, 255, 0.08) 26%,
+          transparent 55%,
+          rgba(255, 218, 92, 0.1) 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .liquid-glass>* {
+      position: relative;
+      z-index: 3;
+    }
+
+    .liquid-pill {
+      position: relative;
+      background: var(--lg-pill-surface);
+      -webkit-backdrop-filter: saturate(135%) contrast(1.03);
+      backdrop-filter: saturate(135%) contrast(1.03);
+      border: 1px solid rgba(255, 255, 255, 0.88);
+      box-shadow:
+        0 10px 26px rgba(175, 130, 20, 0.14),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.95),
+        inset 0 -1px 1px rgba(255, 204, 51, 0.25);
+      isolation: isolate;
+    }
+
+    html.lg-ready .liquid-pill {
+      backdrop-filter: url(#lg-pill) saturate(145%) contrast(1.04);
+    }
+
+    .liquid-pill::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(140deg,
+          rgba(255, 255, 255, 0.98) 0%,
+          rgba(255, 212, 59, 0.55) 45%,
+          rgba(255, 255, 255, 0.7) 100%);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    /* =========================================================
+     TYPOGRAPHY
+     ========================================================= */
+    .eyebrow {
+      font-family: var(--font-script);
+      font-size: clamp(1.6rem, 3.3vw, 2.05rem);
+      color: var(--gold-deep);
+      letter-spacing: 0.02em;
+      margin-bottom: 0.15rem;
+      line-height: 1.1;
+    }
+
+    h1.title,
+    h2.sec-title {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-style: italic;
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      margin: 0 0 0.45rem;
+      text-align: center;
+      color: var(--ink-main);
+      letter-spacing: -0.01em;
+      line-height: 1.18;
+    }
+
+    p.sub {
+      color: var(--ink-muted);
+      text-align: center;
+      font-size: clamp(0.88rem, 1.5vw, 0.98rem);
+      max-width: 48ch;
+      line-height: 1.55;
+      margin: 0 auto 1.1rem;
+      font-weight: 500;
+    }
+
+    /* =========================================================
+     DYNAMIC ISLAND & FESTIVE TOP BUNTING + BALLOONS
+     ========================================================= */
+    .dynamic-island {
+      position: fixed;
+      top: max(14px, env(safe-area-inset-top));
+      left: 50%;
+      transform: translateX(-50%) translateY(-24px) scale(0.92);
+      border-radius: 999px;
+      padding: 6px 10px 6px 7px;
+      z-index: 120;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.55s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .dynamic-island.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0) scale(1);
+    }
+
+    .island-cover {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 50% 50%, #FFFDF7 0 22%, #B57A00 23% 27%, transparent 28%),
+        conic-gradient(from 0deg, #FFE761, #F5B700, #FFF5C0, #D99B00, #FFE761);
+      animation: spinRecord 4.5s linear infinite;
+      animation-play-state: paused;
+      box-shadow: 0 3px 10px rgba(181, 122, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.85);
+      flex-shrink: 0;
+    }
+
+    @keyframes spinRecord {
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    .island-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      padding-right: 4px;
+    }
+
+    .island-text b {
+      color: var(--ink-main);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .island-text span {
+      color: var(--ink-muted);
+      font-size: 0.68rem;
+      font-weight: 500;
+    }
+
+    .island-bars {
+      display: flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 13px;
+      padding: 0 2px;
+    }
+
+    .island-bars i {
+      display: block;
+      width: 2.5px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--gold-deep);
+    }
+
+    .dynamic-island.playing .island-bars i:nth-child(1) {
+      animation: eqBar 0.85s ease-in-out infinite alternate;
+    }
+
+    .dynamic-island.playing .island-bars i:nth-child(2) {
+      animation: eqBar 0.65s ease-in-out 0.2s infinite alternate;
+    }
+
+    .dynamic-island.playing .island-bars i:nth-child(3) {
+      animation: eqBar 0.95s ease-in-out 0.4s infinite alternate;
+    }
+
+    @keyframes eqBar {
+      from {
+        height: 3px;
+        opacity: 0.45;
+      }
+
+      to {
+        height: 13px;
+        opacity: 1;
+      }
+    }
+
+    .island-action {
+      background: linear-gradient(135deg, #FFE761, #F5B700);
+      color: var(--ink-main);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      cursor: pointer;
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      box-shadow: 0 3px 10px rgba(181, 122, 0, 0.22);
+      transition: transform 0.18s ease;
+      flex-shrink: 0;
+    }
+
+    .island-action:active {
+      transform: scale(0.9);
+    }
+
+    .bunting-bar {
+      position: fixed;
+      top: -4px;
+      left: 0;
+      right: 0;
+      display: flex;
+      justify-content: space-between;
+      pointer-events: none;
+      z-index: 8;
+      opacity: 0;
+      transform: translateY(-16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    body.unlocked .bunting-bar {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .bunting-bar svg {
+      width: min(35vw, 310px);
+      height: auto;
+      filter: drop-shadow(0 6px 12px rgba(181, 122, 0, 0.14));
+    }
+
+    .balloon-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 7;
+      overflow: hidden;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+
+    body.unlocked .balloon-layer {
+      opacity: 1;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -140px;
+      width: 56px;
+      height: 110px;
+      cursor: pointer;
+      pointer-events: auto;
+      background: transparent;
+      border: none;
+      padding: 0;
+      animation: floatBalloon linear infinite;
+      transition: transform 0.2s ease;
+      filter: drop-shadow(0 12px 18px rgba(181, 122, 0, 0.18));
+    }
+
+    .balloon:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes floatBalloon {
+      0% {
+        transform: translateY(0) translateX(0) rotate(-3deg);
+      }
+
+      50% {
+        transform: translateY(-58vh) translateX(14px) rotate(4deg);
+      }
+
+      100% {
+        transform: translateY(-125vh) translateX(-10px) rotate(-3deg);
+      }
+    }
+
+    .balloon.popped {
+      animation: none !important;
+      transform: scale(1.45);
+      opacity: 0;
+      transition: transform 0.22s ease, opacity 0.22s ease;
+      pointer-events: none;
+    }
+
+    /* =========================================================
+     INTRO VINYL DISC OVERLAY ("CLICK PLAY!")
+     ========================================================= */
+    .disc-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 140;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: linear-gradient(155deg, var(--bg-cream) 0%, var(--bg-sun) 50%, var(--bg-honey) 100%);
+      transition:
+        opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 0.85s;
+    }
+
+    .disc-overlay.exit-up {
+      opacity: 0;
+      transform: translateY(-95px) scale(0.96);
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    .disc-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      border-radius: 36px;
+      padding: 2.3rem 2.2rem 2rem;
+      width: min(92vw, 410px);
+    }
+
+    .disc-title {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-style: italic;
+      font-size: clamp(2rem, 4.4vw, 2.65rem);
+      margin: 0 0 1.4rem;
+      color: var(--ink-main);
+      letter-spacing: -0.01em;
+      line-height: 1.15;
+    }
+
+    .turntable {
+      position: relative;
+      width: 248px;
+      height: 248px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0.2rem 0 1.35rem;
+      cursor: pointer;
+    }
+
+    .disc-notes {
+      position: absolute;
+      inset: -14px;
+      pointer-events: none;
+    }
+
+    .disc-note {
+      position: absolute;
+      color: var(--gold-deep);
+      font-size: 1.15rem;
+      opacity: 0.72;
+      animation: noteFloat 3.4s ease-in-out infinite alternate;
+    }
+
+    .disc-note:nth-child(1) {
+      top: 8%;
+      left: 4%;
+    }
+
+    .disc-note:nth-child(2) {
+      top: 14%;
+      right: 2%;
+      animation-delay: -1.1s;
+      font-size: 1.35rem;
+    }
+
+    .disc-note:nth-child(3) {
+      bottom: 12%;
+      left: 0%;
+      animation-delay: -2.1s;
+    }
+
+    .disc-note:nth-child(4) {
+      bottom: 8%;
+      right: 6%;
+      animation-delay: -0.7s;
+      font-size: 1rem;
+    }
+
+    @keyframes noteFloat {
+      from {
+        transform: translateY(0) rotate(-8deg);
+        opacity: 0.45;
+      }
+
+      to {
+        transform: translateY(-12px) rotate(10deg);
+        opacity: 0.9;
+      }
+    }
+
+    .vinyl-disc {
+      position: relative;
+      width: 236px;
+      height: 236px;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 50% 50%,
+          transparent 0 34%,
+          rgba(255, 240, 175, 0.08) 34.5%,
+          transparent 35.5%,
+          transparent 52%,
+          rgba(255, 240, 175, 0.08) 52.5%,
+          transparent 53.5%,
+          transparent 72%,
+          rgba(255, 240, 175, 0.09) 72.5%,
+          transparent 73.5%,
+          transparent 88%,
+          rgba(255, 240, 175, 0.08) 88.5%,
+          transparent 89.5%),
+        conic-gradient(from 30deg,
+          #1B1813 0deg, #2C261D 45deg, #14110D 95deg, #2E281E 145deg,
+          #181510 215deg, #322B20 265deg, #16130F 320deg, #1B1813 360deg);
+      box-shadow:
+        0 22px 45px rgba(130, 95, 10, 0.28),
+        0 4px 14px rgba(0, 0, 0, 0.22),
+        inset 0 0 0 5px rgba(255, 232, 130, 0.22),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: spinRecord 5s linear infinite;
+      animation-play-state: paused;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .turntable:hover .vinyl-disc {
+      transform: scale(1.025);
+    }
+
+    .turntable.playing .vinyl-disc {
+      animation-play-state: running;
+    }
+
+    .vinyl-label {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #FFFFFF 0%, #FFF7DB 65%, #FFE78A 100%);
+      border: 2px solid rgba(215, 165, 25, 0.45);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .disc-play-btn {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: none;
+      background: transparent;
+      color: var(--ink-main);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      padding-left: 4px;
+      transition: transform 0.18s ease, color 0.2s ease;
+    }
+
+    .disc-play-btn:hover {
+      transform: scale(1.12);
+      color: var(--gold-deep);
+    }
+
+    .tonearm {
+      position: absolute;
+      top: 26px;
+      right: -10px;
+      width: 96px;
+      height: 18px;
+      transform-origin: 82px 9px;
+      transform: rotate(-32deg);
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      z-index: 4;
+      filter: drop-shadow(0 4px 8px rgba(80, 55, 5, 0.25));
+    }
+
+    .turntable.playing .tonearm {
+      transform: rotate(-16deg);
+    }
+
+    .tonearm-rod {
+      position: absolute;
+      top: 6px;
+      left: 10px;
+      width: 74px;
+      height: 6px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #EADAB0 100%);
+      border: 1px solid rgba(181, 122, 0, 0.25);
+    }
+
+    .tonearm-head {
+      position: absolute;
+      top: 2px;
+      left: 0;
+      width: 18px;
+      height: 14px;
+      border-radius: 4px;
+      background: linear-gradient(135deg, #FFFDF7, #E5C25A);
+      border: 1px solid rgba(181, 122, 0, 0.35);
+    }
+
+    .tonearm-pivot {
+      position: absolute;
+      top: 0;
+      right: 4px;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #FFFFFF, #D8B044);
+      border: 1.5px solid rgba(181, 122, 0, 0.45);
+    }
+
+    .disc-track {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0.42rem 1.05rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+
+    .disc-track b {
+      color: var(--ink-main);
+    }
+
+    /* =========================================================
+     SCROLLABLE STORY FLOW
+     ========================================================= */
+    .story-main {
+      position: relative;
+      z-index: 4;
+      width: 100%;
+    }
+
+    .story-section {
+      position: relative;
+      width: 100%;
+      padding: max(86px, 11vh) 5vw 72px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* SECTION 1: WHITE BACKGROUND FOR CAKE & CANDLES */
+    .sec-cake {
+      min-height: 100dvh;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FFFFFF 86%, rgba(255, 250, 232, 0) 100%);
+    }
+
+    .sec-cake .cake-card {
+      border-color: rgba(235, 190, 55, 0.36);
+      box-shadow:
+        0 24px 58px rgba(175, 130, 20, 0.14),
+        0 4px 16px rgba(130, 95, 10, 0.06),
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.96);
+    }
+
+    .status-pill {
+      padding: 0.42rem 1.15rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      letter-spacing: 0.03em;
+      font-variant-numeric: tabular-nums;
+      margin-bottom: 1.2rem;
+    }
+
+    .cake-card {
+      border-radius: 34px;
+      padding: 2.1rem 2.3rem 1.85rem;
+      width: min(92vw, 430px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 5;
+    }
+
+    .cake-wrapper {
+      position: relative;
+      width: 270px;
+      height: 255px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+      margin-top: 0.4rem;
+    }
+
+    .candles-row {
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: flex-end;
+      gap: 20px;
+      z-index: 6;
+    }
+
+    .candle {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .candle-flame-btn {
+      position: relative;
+      width: 40px;
+      height: 52px;
+      padding: 0;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      margin-bottom: -2px;
+      z-index: 3;
+      transition: transform 0.15s ease;
+    }
+
+    .candle-flame-btn:hover:not(.blown) {
+      transform: scale(1.12);
+    }
+
+    .flame-glow {
+      position: absolute;
+      bottom: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 36px;
+      height: 44px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 200, 40, 0.72), rgba(255, 160, 0, 0.18) 55%, transparent 72%);
+      animation: flameHalo 1.2s ease-in-out infinite alternate;
+      pointer-events: none;
+    }
+
+    .flame-shape {
+      position: relative;
+      width: 15px;
+      height: 28px;
+      border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%;
+      background: linear-gradient(to top, #FF8C00 0%, #FFD43B 55%, #FFFDE4 100%);
+      box-shadow: 0 0 12px rgba(255, 196, 0, 0.85);
+      transform-origin: bottom center;
+      animation: flickerFlame 0.7s ease-in-out infinite alternate;
+      margin-bottom: 5px;
+    }
+
+    .flame-shape::after {
+      content: "";
+      position: absolute;
+      bottom: 3px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 6px;
+      height: 12px;
+      border-radius: 50%;
+      background: #FFFFFF;
+    }
+
+    .candle:nth-child(2) .flame-shape {
+      animation-delay: -0.22s;
+    }
+
+    .candle:nth-child(3) .flame-shape {
+      animation-delay: -0.45s;
+    }
+
+    @keyframes flickerFlame {
+      0% {
+        transform: scale(1, 1) rotate(-2.5deg);
+      }
+
+      50% {
+        transform: scale(0.95, 1.07) rotate(2deg);
+      }
+
+      100% {
+        transform: scale(1.04, 0.96) rotate(-1deg);
+      }
+    }
+
+    @keyframes flameHalo {
+      from {
+        opacity: 0.75;
+        transform: translateX(-50%) scale(0.95);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateX(-50%) scale(1.1);
+      }
+    }
+
+    .candle-flame-btn.blown {
+      cursor: default;
+    }
+
+    .candle-flame-btn.blown .flame-shape,
+    .candle-flame-btn.blown .flame-glow {
+      opacity: 0;
+      transform: scale(0.2);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      animation: none;
+    }
+
+    .smoke-puff {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(130, 118, 95, 0.45);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .candle-flame-btn.blown .smoke-puff {
+      animation: smokeRise 1.1s ease-out forwards;
+    }
+
+    @keyframes smokeRise {
+      0% {
+        opacity: 0.75;
+        transform: translate(-50%, 0) scale(0.6);
+        filter: blur(1px);
+      }
+
+      60% {
+        opacity: 0.45;
+        transform: translate(-35%, -26px) scale(1.7);
+        filter: blur(3px);
+      }
+
+      100% {
+        opacity: 0;
+        transform: translate(-60%, -48px) scale(2.4);
+        filter: blur(5px);
+      }
+    }
+
+    .candle-burst {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: var(--gold-rich);
+      font-size: 1.15rem;
+      pointer-events: none;
+      animation: burstFade 0.65s ease-out forwards;
+    }
+
+    @keyframes burstFade {
+      from {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(0.7);
+      }
+
+      to {
+        opacity: 0;
+        transform: translate(-50%, -26px) scale(1.35);
+      }
+    }
+
+    .candle-wick {
+      width: 2.5px;
+      height: 7px;
+      background: #4A3720;
+      border-radius: 2px;
+      margin-bottom: -1px;
+    }
+
+    .candle-stick {
+      width: 13px;
+      height: 44px;
+      border-radius: 4px 4px 2px 2px;
+      background: repeating-linear-gradient(-35deg, #FFFDF4 0px, #FFFDF4 5px, #FFD43B 5px, #FFD43B 10px);
+      border: 1px solid rgba(205, 145, 0, 0.35);
+      box-shadow: inset -2px 0 4px rgba(181, 122, 0, 0.18), 0 2px 6px rgba(120, 85, 10, 0.14);
+    }
+
+    .cake-body {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .cake-tier-top {
+      position: relative;
+      width: 176px;
+      height: 62px;
+      border-radius: 18px 18px 8px 8px;
+      background: linear-gradient(180deg, #FFFDF5 0%, #FFEFA8 60%, #FFE074 100%);
+      border: 1.5px solid rgba(220, 165, 20, 0.32);
+      box-shadow: inset 0 6px 10px rgba(255, 255, 255, 0.85), 0 4px 12px rgba(160, 115, 10, 0.12);
+      overflow: hidden;
+      z-index: 3;
+    }
+
+    .cake-drip {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 22px;
+      background: #FFFFFF;
+      border-radius: 0 0 12px 12px;
+      box-shadow: 0 3px 6px rgba(215, 165, 30, 0.15);
+    }
+
+    .cake-drip::after {
+      content: "";
+      position: absolute;
+      bottom: -7px;
+      left: 10px;
+      width: 18px;
+      height: 14px;
+      background: #FFFFFF;
+      border-radius: 50%;
+      box-shadow:
+        28px 2px 0 #FFFFFF, 58px -1px 0 #FFFFFF, 88px 3px 0 #FFFFFF,
+        118px 0px 0 #FFFFFF, 142px 2px 0 #FFFFFF;
+    }
+
+    .cake-sprinkles {
+      position: absolute;
+      inset: 22px 10px 8px;
+      pointer-events: none;
+    }
+
+    .cake-sprinkles i {
+      position: absolute;
+      width: 7px;
+      height: 3px;
+      border-radius: 999px;
+      display: block;
+    }
+
+    .cake-tier-bottom {
+      position: relative;
+      width: 234px;
+      height: 76px;
+      margin-top: -6px;
+      border-radius: 18px 18px 14px 14px;
+      background: linear-gradient(180deg, #FFF5C8 0%, #FFE27A 58%, #F8CA40 100%);
+      border: 1.5px solid rgba(210, 150, 10, 0.35);
+      box-shadow: inset 0 6px 12px rgba(255, 255, 255, 0.7), 0 8px 18px rgba(160, 115, 10, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .cake-tier-bottom::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 18px;
+      background: #FFFDF7;
+      border-radius: 0 0 14px 14px;
+    }
+
+    .cake-badge {
+      margin-top: 12px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(215, 160, 20, 0.4);
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 600;
+      font-size: 0.78rem;
+      color: var(--gold-deep);
+    }
+
+    .cake-plate {
+      width: 268px;
+      height: 14px;
+      margin-top: -2px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F3E1A5 100%);
+      border: 1px solid rgba(205, 155, 30, 0.38);
+      box-shadow: 0 10px 20px rgba(155, 110, 10, 0.2);
+      z-index: 1;
+    }
+
+    .cake-stand-stem {
+      width: 58px;
+      height: 18px;
+      background: linear-gradient(90deg, #E5C158, #FFF4C8, #D9AA28);
+      border-radius: 0 0 8px 8px;
+    }
+
+    .cake-stand-base {
+      width: 132px;
+      height: 10px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, #FFF7D6 0%, #DFB33B 100%);
+      box-shadow: 0 8px 18px rgba(155, 110, 10, 0.18);
+    }
+
+    /* Scroll Down Prompt after Candles are Blown */
+    .scroll-cue {
+      margin-top: 1.5rem;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: var(--gold-deep);
+      font-weight: 700;
+      font-size: 0.88rem;
+      opacity: 0;
+      transform: translateY(14px);
+      pointer-events: none;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .scroll-cue.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .scroll-cue-pill {
+      padding: 0.6rem 1.45rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, #FFF1A8, #FFD43B);
+      color: var(--ink-main);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 10px 24px rgba(215, 155, 0, 0.24);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      animation: bounceDown 1.6s ease-in-out infinite;
+    }
+
+    @keyframes bounceDown {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(6px);
+      }
+    }
+
+    /* =========================================================
+     SECTION 2: GALLERY ("SHOTS OF YOU THAT I TAKE SECRETLY")
+     ========================================================= */
+    .sec-gallery {
+      background: transparent;
+    }
+
+    .gallery-grid {
+      width: min(94vw, 980px);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
+      gap: 22px 20px;
+      margin-top: 1.4rem;
+      align-items: center;
+      justify-items: center;
+    }
+
+    .polaroid {
+      position: relative;
+      background: #FFFFFF;
+      padding: 9px 9px 10px;
+      border-radius: 12px;
+      box-shadow:
+        0 14px 32px rgba(145, 105, 15, 0.18),
+        0 2px 8px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(255, 224, 110, 0.72);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+      cursor: pointer;
+      width: 100%;
+      max-width: 196px;
+    }
+
+    .polaroid:nth-child(odd) {
+      transform: rotate(-2.5deg);
+    }
+
+    .polaroid:nth-child(even) {
+      transform: rotate(2.5deg);
+    }
+
+    .polaroid:nth-child(3n) {
+      transform: rotate(-1.2deg) translateY(4px);
+    }
+
+    .polaroid::before {
+      content: "";
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 46px;
+      height: 15px;
+      background: rgba(255, 218, 82, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      border-radius: 2px;
+      box-shadow: 0 2px 5px rgba(160, 120, 10, 0.12);
+    }
+
+    .polaroid img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 6px;
+      background: #FFF7D6;
+    }
+
+    .polaroid-cap {
+      display: block;
+      font-family: var(--font-script);
+      font-size: 1.08rem;
+      color: var(--ink-muted);
+      text-align: center;
+      margin-top: 6px;
+      line-height: 1.15;
+    }
+
+    .polaroid.chat-sticker {
+      background: #1B1B1D;
+      padding: 7px;
+      border-radius: 16px;
+      border: 3px solid #FFFFFF;
+      max-width: 210px;
+    }
+
+    .polaroid.chat-sticker img {
+      aspect-ratio: auto;
+      max-height: 104px;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #000000;
+    }
+
+    .polaroid:hover {
+      transform: scale(1.06) rotate(0deg) !important;
+      z-index: 10;
+      box-shadow: 0 22px 44px rgba(165, 120, 10, 0.26);
+    }
+
+    /* =========================================================
+     SECTION 3: LOVE-WORDS HEART ANIMATION + MESSAGE IN A BOTTLE
+     ========================================================= */
+    .sec-bottle {
+      min-height: 100dvh;
+      background: transparent;
+      overflow: hidden;
+      padding-bottom: 96px;
+    }
+
+    .heart-canvas-wrap {
+      position: relative;
+      width: min(96vw, 720px);
+      height: min(62vh, 500px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.4rem;
+    }
+
+    #loveHeartCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    /* Crystal-Clear Glass Bottle in the Center of the Heart */
+    .bottle-btn {
+      position: relative;
+      z-index: 5;
+      width: 146px;
+      height: 224px;
+      border: none;
+      background: transparent;
+      padding: 0;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: bottleBob 3.2s ease-in-out infinite;
+      transition: transform 0.25s ease;
+      filter: drop-shadow(0 18px 34px rgba(175, 125, 15, 0.24));
+    }
+
+    @keyframes bottleBob {
+
+      0%,
+      100% {
+        transform: translateY(0) rotate(-1.5deg);
+      }
+
+      50% {
+        transform: translateY(-9px) rotate(1.5deg);
+      }
+    }
+
+    .bottle-btn:hover {
+      animation-play-state: paused;
+      transform: scale(1.07);
+    }
+
+    .bottle-cork {
+      transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+      transform-origin: center;
+    }
+
+    .bottle-scroll {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .bottle-btn.uncorked .bottle-cork {
+      transform: translate(16px, -38px) rotate(28deg);
+      opacity: 0;
+    }
+
+    .bottle-btn.uncorked .bottle-scroll {
+      transform: translateY(-48px) scale(1.08);
+    }
+
+    .bottle-hint {
+      margin-top: 0.6rem;
+      padding: 0.5rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      z-index: 5;
+    }
+
+    /* =========================================================
+     OVERLAY 1: ENVELOPE MODAL (POPS OUT OF BOTTLE)
+     ========================================================= */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 160;
+      background: rgba(255, 249, 226, 0.72);
+      -webkit-backdrop-filter: saturate(140%);
+      backdrop-filter: saturate(140%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.42s ease, visibility 0s linear 0.42s;
+    }
+
+    .modal-overlay.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transition: opacity 0.42s ease;
+    }
+
+    .envelope-card {
+      border-radius: 34px;
+      padding: 2.3rem 2.1rem;
+      width: min(92vw, 430px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      transform: translateY(30px) scale(0.92);
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-overlay.open .envelope-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .envelope-btn {
+      position: relative;
+      width: 256px;
+      height: 172px;
+      border: none;
+      padding: 0;
+      background: transparent;
+      cursor: pointer;
+      margin: 0.8rem 0 0.6rem;
+      perspective: 900px;
+      animation: floatEnvelope 3.2s ease-in-out infinite;
+    }
+
+    @keyframes floatEnvelope {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
+    .envelope-btn:hover {
+      animation-play-state: paused;
+      transform: translateY(-4px) scale(1.03);
+    }
+
+    .env-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      background: linear-gradient(180deg, #FFF7DC 0%, #FFE89E 100%);
+      border: 1.5px solid rgba(210, 155, 20, 0.35);
+      box-shadow: 0 18px 40px rgba(165, 120, 15, 0.22);
+      overflow: hidden;
+    }
+
+    .env-letter-preview {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      top: 18px;
+      height: 132px;
+      background: #FFFFFF;
+      border-radius: 10px;
+      border: 1px solid rgba(235, 190, 60, 0.4);
+      box-shadow: 0 4px 12px rgba(140, 100, 10, 0.1);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.15s;
+      z-index: 2;
+    }
+
+    .env-letter-preview span {
+      font-family: var(--font-script);
+      font-size: 1.35rem;
+      color: var(--gold-deep);
+    }
+
+    .env-letter-preview small {
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .env-front {
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      z-index: 3;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .env-front::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, #FFFDF7 0%, #FFF3C4 100%);
+      clip-path: polygon(0 0, 50% 56%, 100% 0, 100% 100%, 0 100%);
+    }
+
+    .env-front::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255, 232, 145, 0.45), rgba(248, 212, 95, 0.65));
+      clip-path: polygon(0 100%, 50% 48%, 100% 100%);
+    }
+
+    .env-flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 102px;
+      background: linear-gradient(180deg, #FFFDF5 0%, #FFE999 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 4;
+      filter: drop-shadow(0 4px 6px rgba(175, 130, 20, 0.16));
+    }
+
+    .wax-seal {
+      position: absolute;
+      top: 76px;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #FFF1A8 0%, #FFD233 45%, #D99B00 100%);
+      border: 2px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 6px 16px rgba(181, 122, 0, 0.35), inset 0 2px 4px rgba(255, 255, 255, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #5C3D00;
+      font-size: 1.15rem;
+      z-index: 5;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    .envelope-btn.opened {
+      animation: none;
+      pointer-events: none;
+    }
+
+    .envelope-btn.opened .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.4);
+    }
+
+    .envelope-btn.opened .env-flap {
+      transform: rotateX(180deg);
+      z-index: 1;
+    }
+
+    .envelope-btn.opened .env-letter-preview {
+      transform: translateY(-54px);
+    }
+
+    /* =========================================================
+     OVERLAY 2: FINAL LETTER WITH PHOTOS INSIDE THE LETTER SHEET
+     ========================================================= */
+    .letter-sheet {
+      width: min(94vw, 660px);
+      max-height: min(86dvh, 720px);
+      border-radius: 32px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      padding: 1.8rem 1.1rem 1.8rem 1.9rem;
+      text-align: left;
+      overflow: hidden;
+      background:
+        radial-gradient(380px circle at var(--mx, 25%) var(--my, 16%),
+          rgba(255, 255, 255, 0.65),
+          rgba(255, 246, 204, 0.45) 55%,
+          rgba(255, 253, 242, 0.78) 100%);
+    }
+
+    .letter-scroll {
+      overflow-y: auto;
+      min-height: 0;
+      -webkit-overflow-scrolling: touch;
+      padding-right: 0.8rem;
+    }
+
+    .letter-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .letter-scroll::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .letter-scroll::-webkit-scrollbar-thumb {
+      background: rgba(199, 136, 0, 0.42);
+      border-radius: 999px;
+    }
+
+    .letter-crest {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 0.85rem;
+      color: var(--gold-deep);
+    }
+
+    .letter-crest span {
+      height: 1px;
+      width: 48px;
+      background: linear-gradient(90deg, transparent, rgba(199, 136, 0, 0.45), transparent);
+    }
+
+    .letter-sheet h2 {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 600;
+      font-size: clamp(1.42rem, 3.2vw, 2rem);
+      text-align: center;
+      margin: 0 0 1.4rem;
+      color: var(--ink-main);
+      line-height: 1.3;
+    }
+
+    .letter-sheet p {
+      font-size: clamp(0.92rem, 1.45vw, 1.02rem);
+      line-height: 1.85;
+      color: var(--ink-main);
+      margin: 0 0 1.15rem;
+      font-weight: 500;
+    }
+
+    /* Inline Editorial Photos Inside the Letter */
+    .inline-polaroid {
+      background: #FFFFFF;
+      padding: 7px 7px 8px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 212, 59, 0.75);
+      box-shadow: 0 10px 24px rgba(155, 110, 15, 0.16);
+      cursor: pointer;
+      transition: transform 0.25s ease;
+      position: relative;
+    }
+
+    .inline-polaroid::before {
+      content: "";
+      position: absolute;
+      top: -8px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 38px;
+      height: 13px;
+      background: rgba(255, 218, 82, 0.78);
+      border-radius: 2px;
+    }
+
+    .inline-polaroid:hover {
+      transform: scale(1.04) rotate(0deg) !important;
+    }
+
+    .inline-polaroid img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .inline-polaroid span {
+      display: block;
+      font-family: var(--font-script);
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+      text-align: center;
+      margin-top: 4px;
+    }
+
+    .float-right-pic {
+      float: right;
+      width: 120px;
+      margin: 3px 0 8px 12px;
+      transform: rotate(3deg);
+    }
+
+    .float-left-pic {
+      float: left;
+      width: 120px;
+      margin: 4px 12px 8px 0;
+      transform: rotate(-3deg);
+    }
+
+    .inline-strip {
+      clear: both;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 0.65rem 0 0.8rem;
+      padding: 4px 0;
+    }
+
+    .inline-strip .inline-polaroid {
+      width: 104px;
+    }
+
+    .inline-strip .inline-sticker {
+      background: #1B1B1D;
+      border: 2.5px solid #FFFFFF;
+      border-radius: 14px;
+      padding: 5px;
+      box-shadow: 0 10px 22px rgba(155, 110, 15, 0.18);
+      width: 158px;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .inline-strip .inline-sticker:hover {
+      transform: scale(1.05);
+    }
+
+    .inline-strip .inline-sticker img {
+      display: block;
+      width: 100%;
+      max-height: 76px;
+      object-fit: contain;
+      border-radius: 9px;
+      background: #000000;
+    }
+
+    .signature {
+      clear: both;
+      font-family: var(--font-script);
+      font-size: 2.35rem;
+      color: var(--gold-deep);
+      text-align: right;
+      margin-top: 1.2rem;
+    }
+
+    .letter-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 1.15rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid rgba(199, 136, 0, 0.16);
+    }
+
+    .action-pill {
+      cursor: pointer;
+      border-radius: 999px;
+      padding: 0.56rem 1.2rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ink-main);
+      transition: transform 0.18s ease;
+    }
+
+    .action-pill.primary {
+      background: linear-gradient(135deg, #FFF1A8, #FFD43B);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      box-shadow: 0 8px 20px rgba(215, 155, 0, 0.22);
+    }
+
+    .action-pill:hover {
+      transform: translateY(-2px);
+    }
+
+    .action-pill:active {
+      transform: scale(0.95);
+    }
+
+    /* =========================================================
+     CONFETTI, TOAST, POP LABELS, TRAIL SPARKS & PHOTO MODAL
+     ========================================================= */
+    #confetti-wrap {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 210;
+      overflow: hidden;
+    }
+
+    .confetti {
+      position: absolute;
+      top: -10%;
+      border-radius: 2px;
+      animation: confettiFall linear forwards;
+    }
+
+    @keyframes confettiFall {
+      to {
+        transform: translateY(112vh) rotate(480deg);
+        opacity: 0.9;
+      }
+    }
+
+    .toast {
+      position: fixed;
+      top: max(68px, calc(env(safe-area-inset-top) + 62px));
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px) scale(0.95);
+      opacity: 0;
+      pointer-events: none;
+      padding: 0.56rem 1.35rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ink-main);
+      z-index: 220;
+      transition: all 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0) scale(1);
+    }
+
+    .pop-label {
+      position: fixed;
+      font-family: var(--font-script);
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      text-shadow: 0 2px 10px rgba(255, 255, 255, 0.95);
+      pointer-events: none;
+      z-index: 220;
+      animation: popFloatUp 0.9s ease-out forwards;
+    }
+
+    @keyframes popFloatUp {
+      from {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(0.85);
+      }
+
+      to {
+        opacity: 0;
+        transform: translate(-50%, -44px) scale(1.15);
+      }
+    }
+
+    .trail-spark {
+      position: fixed;
+      pointer-events: none;
+      color: #E6A400;
+      font-size: 11px;
+      z-index: 90;
+      animation: trailFade 0.75s ease-out forwards;
+      text-shadow: 0 0 8px rgba(255, 212, 59, 0.85);
+    }
+
+    @keyframes trailFade {
+      from {
+        opacity: 0.9;
+        transform: translate(-50%, -50%) scale(1) rotate(0deg);
+      }
+
+      to {
+        opacity: 0;
+        transform: translate(-50%, calc(-50% - 18px)) scale(0.35) rotate(55deg);
+      }
+    }
+
+    .photo-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 240;
+      background: rgba(255, 248, 224, 0.65);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.28s ease, visibility 0s linear 0.28s;
+    }
+
+    .photo-modal.open {
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.28s ease;
+    }
+
+    .photo-modal-card {
+      background: #FFFFFF;
+      padding: 14px 14px 18px;
+      border-radius: 20px;
+      border: 2px solid rgba(255, 212, 59, 0.65);
+      box-shadow: 0 28px 65px rgba(145, 105, 15, 0.28);
+      width: min(88vw, 370px);
+      max-height: calc(100dvh - 40px);
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transform: scale(0.92);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-modal.open .photo-modal-card {
+      transform: scale(1);
+    }
+
+    .photo-modal-card img {
+      width: 100%;
+      max-height: 62vh;
+      object-fit: contain;
+      border-radius: 12px;
+      background: #FFFDF5;
+    }
+
+    .photo-modal-cap {
+      font-family: var(--font-script);
+      font-size: 1.55rem;
+      color: var(--gold-deep);
+      margin: 10px 0 6px;
+      text-align: center;
+    }
+
+    .photo-modal-close {
+      border: none;
+      border-radius: 999px;
+      padding: 0.45rem 1.25rem;
+      background: linear-gradient(135deg, #FFF1A8, #FFD43B);
+      color: var(--ink-main);
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.78rem;
+      cursor: pointer;
+      min-height: 44px;
+    }
+
+    @media (max-width: 820px) {
+      .letter-sheet {
+        width: min(94vw, 660px);
+        max-height: min(90dvh, 760px);
+        padding: 1.55rem 1rem 1.4rem 1.5rem;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .modal-overlay,
+      .photo-modal {
+        padding: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
+      }
+      .float-right-pic,
+      .float-left-pic {
+        float: none;
+        width: min(38vw, 128px);
+        margin: 0.4rem auto 0.7rem;
+        display: block;
+      }
+
+      .letter-sheet {
+        width: 100%;
+        max-height: 100%;
+        padding: 1.1rem 0.7rem 1rem 0.85rem;
+        border-radius: 22px;
+      }
+
+      .letter-scroll { padding-right: 0.4rem; }
+      .letter-sheet h2 { font-size: clamp(1.3rem, 5.8vw, 1.65rem); margin-bottom: 1rem; }
+      .letter-sheet p { font-size: clamp(0.92rem, 3.9vw, 1rem); line-height: 1.7; }
+      .inline-strip { gap: 8px; margin: 0.75rem 0 0.8rem; padding: 4px 0; }
+      .inline-strip .inline-polaroid { width: min(29vw, 104px); }
+      .signature { font-size: clamp(1.9rem, 8vw, 2.2rem); }
+      .letter-actions { gap: 8px; }
+      .action-pill { min-height: 44px; }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .heart-canvas-wrap {
+        height: 400px;
+      }
+      .photo-modal-card { width: min(92vw, 370px); max-height: 100%; padding: 10px 10px 12px; }
+      .photo-modal-card img { max-height: min(58dvh, 540px); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- SVG Filters: Crystal-Clear Optical Refraction + RGB Chromatic Dispersion (Zero Blur) -->
+  <svg id="liquid-glass-svg" aria-hidden="true"
+    style="position:fixed;width:0;height:0;overflow:hidden;pointer-events:none;">
+    <defs>
+      <filter id="lg-card" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgMapCard" x="0%" y="0%" width="100%" height="100%" preserveAspectRatio="none" result="lensMap" />
+        <feDisplacementMap in="SourceGraphic" in2="lensMap" scale="68" xChannelSelector="R" yChannelSelector="G"
+          result="dispR" />
+        <feDisplacementMap in="SourceGraphic" in2="lensMap" scale="56" xChannelSelector="R" yChannelSelector="G"
+          result="dispG" />
+        <feDisplacementMap in="SourceGraphic" in2="lensMap" scale="44" xChannelSelector="R" yChannelSelector="G"
+          result="dispB" />
+        <feColorMatrix in="dispR" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="rOnly" />
+        <feColorMatrix in="dispG" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="gOnly" />
+        <feColorMatrix in="dispB" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="bOnly" />
+        <feComposite in="rOnly" in2="gOnly" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="rg" />
+        <feComposite in="rg" in2="bOnly" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" />
+      </filter>
+
+      <filter id="lg-pill" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feImage id="lgMapPill" x="0%" y="0%" width="100%" height="100%" preserveAspectRatio="none" result="lensMap" />
+        <feDisplacementMap in="SourceGraphic" in2="lensMap" scale="30" xChannelSelector="R" yChannelSelector="G"
+          result="dispR" />
+        <feDisplacementMap in="SourceGraphic" in2="lensMap" scale="24" xChannelSelector="R" yChannelSelector="G"
+          result="dispG" />
+        <feDisplacementMap in="SourceGraphic" in2="lensMap" scale="18" xChannelSelector="R" yChannelSelector="G"
+          result="dispB" />
+        <feColorMatrix in="dispR" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="rOnly" />
+        <feColorMatrix in="dispG" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="gOnly" />
+        <feColorMatrix in="dispB" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="bOnly" />
+        <feComposite in="rOnly" in2="gOnly" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" result="rg" />
+        <feComposite in="rg" in2="bOnly" operator="arithmetic" k1="0" k2="1" k3="1" k4="0" />
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="sunlit-backdrop" aria-hidden="true"></div>
+  <div class="sunlit-glows" aria-hidden="true"></div>
+  <div id="sparkleField" aria-hidden="true"></div>
+
+  <!-- Top Festive Sunny-Yellow Bunting Garland -->
+  <div class="bunting-bar" aria-hidden="true">
+    <svg viewBox="0 0 320 75" fill="none">
+      <path d="M0 4 Q160 36 320 10" stroke="#D9A326" stroke-width="2" fill="none" />
+      <polygon points="16,7 50,14 28,50" fill="#FFD43B" />
+      <polygon points="62,15 96,20 74,56" fill="#FFFDF5" stroke="#F5C43D" stroke-width="1.2" />
+      <polygon points="108,21 142,23 122,59" fill="#FFE885" />
+      <polygon points="154,23 188,22 170,58" fill="#FAB005" />
+      <polygon points="200,21 234,18 218,54" fill="#FFFDF5" stroke="#F5C43D" stroke-width="1.2" />
+      <polygon points="246,17 280,13 266,49" fill="#FFD43B" />
+    </svg>
+    <svg viewBox="0 0 320 75" fill="none" style="transform:scaleX(-1);">
+      <path d="M0 4 Q160 36 320 10" stroke="#D9A326" stroke-width="2" fill="none" />
+      <polygon points="16,7 50,14 28,50" fill="#FFE885" />
+      <polygon points="62,15 96,20 74,56" fill="#FFD43B" />
+      <polygon points="108,21 142,23 122,59" fill="#FFFDF5" stroke="#F5C43D" stroke-width="1.2" />
+      <polygon points="154,23 188,22 170,58" fill="#FFD43B" />
+      <polygon points="200,21 234,18 218,54" fill="#FAB005" />
+      <polygon points="246,17 280,13 266,49" fill="#FFFDF5" stroke="#F5C43D" stroke-width="1.2" />
+    </svg>
+  </div>
+
+  <!-- Floating Interactive Sunny-Yellow Balloons -->
+  <div class="balloon-layer" id="balloonLayer"></div>
+
+  <div id="confetti-wrap"></div>
+  <div class="toast liquid-pill" id="toast"></div>
+
+  <audio id="bgm" src="nothin-on-you.m4a" preload="auto" loop></audio>
+
+  <!-- Floating Dynamic Island Mini Player -->
+  <div class="dynamic-island liquid-pill" id="miniPlayer">
+    <div class="island-cover"></div>
+    <div class="island-text">
+      <b>Nothin' on You</b>
+      <span>B.o.B feat. Bruno Mars</span>
+    </div>
+    <div class="island-bars" aria-hidden="true"><i></i><i></i><i></i></div>
+    <button class="island-action" id="playPauseBtn" aria-label="Putar atau jeda musik">
+      <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor">
+        <path d="M4.2 2.4v11.2L13.5 8 4.2 2.4z" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- STEP 1: INTRO VINYL DISC OVERLAY ("CLICK PLAY!") -->
+  <section class="disc-overlay" id="screen-disc">
+    <div class="liquid-glass disc-card">
+      <div class="eyebrow">untuk Shakeela ✦</div>
+      <h1 class="disc-title">Click Play!</h1>
+
+      <div class="turntable" id="turntable">
+        <div class="disc-notes" aria-hidden="true">
+          <span class="disc-note">♪</span>
+          <span class="disc-note">♫</span>
+          <span class="disc-note">✦</span>
+          <span class="disc-note">♪</span>
+        </div>
+        <div class="vinyl-disc">
+          <div class="vinyl-label">
+            <button type="button" class="disc-play-btn" id="discPlayBtn" aria-label="Putar lagu Nothin' on You">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M7 4.5v15l12.5-7.5L7 4.5z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="tonearm" aria-hidden="true">
+          <div class="tonearm-head"></div>
+          <div class="tonearm-rod"></div>
+          <div class="tonearm-pivot"></div>
+        </div>
+      </div>
+
+      <div class="disc-track liquid-pill">
+        <span>♪</span>
+        <b>Nothin' on You</b>
+        <span>— B.o.B feat. Bruno Mars</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERTICAL SCROLLABLE STORY -->
+  <main class="story-main" id="storyMain">
+    <!-- SECTION 1: WHITE BACKGROUND — CAKE WITH 3 CANDLES -->
+    <section class="story-section sec-cake" id="sec-cake">
+      <div class="eyebrow">make a wish, Shakeela! ✦</div>
+      <h1 class="title">Tiup Lilinnya</h1>
+      <p class="sub">Pencet satu per satu ke-3 api lilin di atas kue ulang tahunmu ya ✨</p>
+      <div class="status-pill liquid-pill" id="candleStatusPill">Lilin Ditiup: 0 / 3</div>
+
+      <div class="liquid-glass cake-card">
+        <div class="cake-wrapper">
+          <div class="candles-row" id="candlesRow">
+            <div class="candle">
+              <button type="button" class="candle-flame-btn" aria-label="Tiup lilin 1">
+                <span class="flame-glow"></span><span class="flame-shape"></span><span class="smoke-puff"></span>
+              </button>
+              <div class="candle-wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="candle">
+              <button type="button" class="candle-flame-btn" aria-label="Tiup lilin 2">
+                <span class="flame-glow"></span><span class="flame-shape"></span><span class="smoke-puff"></span>
+              </button>
+              <div class="candle-wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="candle">
+              <button type="button" class="candle-flame-btn" aria-label="Tiup lilin 3">
+                <span class="flame-glow"></span><span class="flame-shape"></span><span class="smoke-puff"></span>
+              </button>
+              <div class="candle-wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+          </div>
+
+          <div class="cake-body">
+            <div class="cake-tier-top">
+              <div class="cake-drip"></div>
+              <div class="cake-sprinkles" aria-hidden="true">
+                <i style="top:14px;left:18px;background:#FFD43B;transform:rotate(25deg);"></i>
+                <i style="top:10px;left:54px;background:#FAB005;transform:rotate(-15deg);"></i>
+                <i style="top:16px;left:94px;background:#FFFFFF;transform:rotate(35deg);"></i>
+                <i style="top:9px;left:130px;background:#FFD43B;transform:rotate(-30deg);"></i>
+                <i style="top:24px;left:38px;background:#FFFFFF;transform:rotate(12deg);"></i>
+                <i style="top:22px;left:114px;background:#FAB005;transform:rotate(-20deg);"></i>
+              </div>
+            </div>
+            <div class="cake-tier-bottom">
+              <div class="cake-badge">Happy Birthday ✦</div>
+            </div>
+            <div class="cake-plate"></div>
+            <div class="cake-stand-stem"></div>
+            <div class="cake-stand-base"></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#sec-gallery" class="scroll-cue" id="scrollCue">
+        <span class="scroll-cue-pill">Yeay! Scroll ke bawah ya ↓</span>
+      </a>
+    </section>
+
+    <!-- SECTION 2: GALLERY ("shots of you that i take secretly") -->
+    <section class="story-section sec-gallery" id="sec-gallery">
+      <div class="eyebrow">koleksi favoritku ✦</div>
+      <h2 class="sec-title">shots of you that i take secretly</h2>
+
+      <div class="gallery-grid">
+        <div class="polaroid"><img src="photos/cake-1.jpg" alt="Shakeela memory 1"></div>
+        <div class="polaroid"><img src="photos/cake-2.jpg" alt="Shakeela memory 2"></div>
+        <div class="polaroid"><img src="photos/cake-3.jpg" alt="Shakeela memory 3"></div>
+        <div class="polaroid"><img src="photos/cake-4.jpg" alt="Shakeela memory 4"></div>
+        <div class="polaroid"><img src="photos/cake-5.jpg" alt="Shakeela memory 5"></div>
+        <div class="polaroid"><img src="photos/letter-1.jpg" alt="Shakeela memory 6"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: LOVE-WORDS HEART ANIMATION + MESSAGE IN A GLASS BOTTLE -->
+    <section class="story-section sec-bottle" id="sec-bottle">
+      <div class="eyebrow">satu lagi buat kamu ✦</div>
+      <h2 class="sec-title">Pesan di Dalam Botol</h2>
+      <p class="sub">Ada botol kaca di tengah hati ini — ketuk botolnya untuk mengeluarkan suratnya ya 💛</p>
+
+      <div class="heart-canvas-wrap" id="heartCanvasWrap">
+        <canvas id="loveHeartCanvas"></canvas>
+
+        <button type="button" class="bottle-btn" id="bottleBtn" aria-label="Ketuk botol kaca untuk mengeluarkan surat">
+          <svg viewBox="0 0 150 230" fill="none">
+            <defs>
+              <linearGradient id="glassBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.72" />
+                <stop offset="40%" stop-color="#FFF7D6" stop-opacity="0.34" />
+                <stop offset="100%" stop-color="#FFE066" stop-opacity="0.46" />
+              </linearGradient>
+              <linearGradient id="corkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#C98A2C" />
+                <stop offset="50%" stop-color="#E5B15A" />
+                <stop offset="100%" stop-color="#B0741D" />
+              </linearGradient>
+            </defs>
+
+            <!-- Cork Stopper -->
+            <g class="bottle-cork">
+              <path d="M58 14 C58 10 92 10 92 14 L89 44 C89 47 61 47 61 44 Z" fill="url(#corkGrad)" stroke="#8F5C14"
+                stroke-width="1.2" />
+              <ellipse cx="75" cy="14" rx="17" ry="4" fill="#F0C475" />
+            </g>
+
+            <!-- Rolled Letter Inside Bottle -->
+            <g class="bottle-scroll">
+              <rect x="57" y="92" width="36" height="86" rx="8" transform="rotate(-8 75 135)" fill="#FFFDF5"
+                stroke="#E5B73B" stroke-width="1.4" />
+              <rect x="55" y="128" width="40" height="10" rx="4" transform="rotate(-8 75 135)" fill="#FFD43B" />
+              <circle cx="75" cy="133" r="6" fill="#F5B700" stroke="#FFFFFF" stroke-width="1.2" />
+            </g>
+
+            <!-- Crystal Glass Bottle -->
+            <path
+              d="M56 42 L94 42 L92 66 C92 76 118 88 122 114 L124 188 C124 206 106 216 75 216 C44 216 26 206 26 188 L28 114 C32 88 58 76 58 66 Z"
+              fill="url(#glassBodyGrad)" stroke="rgba(255, 255, 255, 0.94)" stroke-width="2.4" />
+
+            <!-- Glass Rim & Specular Highlights -->
+            <rect x="52" y="38" width="46" height="10" rx="5" fill="rgba(255, 255, 255, 0.68)"
+              stroke="rgba(255, 212, 59, 0.65)" stroke-width="1.5" />
+            <path d="M40 118 C39 144 39 172 41 190" stroke="rgba(255, 255, 255, 0.88)" stroke-width="4.5"
+              stroke-linecap="round" />
+            <path d="M108 126 C110 148 109 170 107 186" stroke="rgba(255, 224, 102, 0.55)" stroke-width="2.5"
+              stroke-linecap="round" />
+            <ellipse cx="75" cy="202" rx="34" ry="7" fill="rgba(255, 212, 59, 0.25)" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="bottle-hint liquid-pill">Ketuk botol kaca untuk keluarkan amplop ✦</div>
+    </section>
+  </main>
+
+  <!-- OVERLAY 1: ENVELOPE THAT COMES OUT OF THE BOTTLE -->
+  <div class="modal-overlay" id="envelopeModal" role="dialog" aria-modal="true" aria-label="Amplop surat ulang tahun">
+    <div class="liquid-glass envelope-card">
+      <div class="eyebrow">surat dari dalam botol ✦</div>
+      <h2 class="sec-title">Ada Surat Untukmu</h2>
+      <p class="sub">Ketuk amplop ini untuk membuka dan membaca isinya ya 💛</p>
+
+      <button type="button" class="envelope-btn" id="envelopeBtn" aria-label="Buka amplop surat ulang tahun">
+        <div class="env-back"></div>
+        <div class="env-letter-preview">
+          <span>Untuk Shakeela ✦</span>
+          <small>Tap untuk baca</small>
+        </div>
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="wax-seal">✦</div>
+      </button>
+    </div>
+  </div>
+
+  <!-- OVERLAY 2: FINAL LETTER WITH PHOTOS INSIDE THE LETTER SHEET -->
+  <div class="modal-overlay" id="letterModal" role="dialog" aria-modal="true" aria-label="Surat ulang tahun Shakeela">
+    <div class="liquid-glass letter-sheet" id="letterSheet">
+      <div class="letter-scroll">
+        <div class="letter-crest" aria-hidden="true">
+          <span></span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l2.3 6.7L21 11l-6.7 2.3L12 20l-2.3-6.7L3 11l6.7-2.3L12 2z" />
+          </svg>
+          <span></span>
+        </div>
+        <h2>Selamat Ulang Tahun, <span style="white-space:nowrap;">Shakeela 🎉</span></h2>
+
+        <!-- Paragraph 1 with Photo 1 inside the letter -->
+        <div class="inline-polaroid float-right-pic zoomable">
+          <img src="photos/letter-1.jpg" alt="Shakeela 2026">
+        </div>
+        <p>HAPPY BIRTHDAYY CANTII N IMUPP, hari ini spesial banget karena hari ini hari ulang tahun kamuu, aku harap
+          kamu selalu bahagia dan baik baik saja, semogaa di umur yang sekarang dan ke depannya yang selama ini kamu mau
+          bisa segera terwujudd.</p>
+
+        <!-- Inline Mini Strip of Face Photos inside the letter -->
+        <div class="inline-strip">
+          <div class="inline-polaroid zoomable" style="transform:rotate(-3deg);">
+            <img src="photos/cake-4.jpg" alt="Shakeela pramuka">
+          </div>
+          <div class="inline-polaroid zoomable" style="transform:rotate(3deg);">
+            <img src="photos/cake-2.jpg" alt="Shakeela 2025 memories">
+          </div>
+        </div>
+
+        <!-- Paragraph 2 with Photo inside the letter -->
+        <div class="inline-polaroid float-left-pic zoomable">
+          <img src="photos/cake-3.jpg" alt="Shakeela imup">
+        </div>
+        <p>akuu pengen kamu tau aku banggaaa banget sama kamuu, bangga dengan cara kamu ngadepin hari hari yang capek,
+          dan bangga liat kamu tetep berusaha jadi versi terbaik dari diri kamu sendiri, walau kadang capek, kamu jauh
+          lebih kuat dari yang kamu kira, makasih yaa buat hal hal kecil yang mungkin kamu anggap biasa, cerita random,
+          sabar dengerin keluh kesah aku, semua itu berarti lebih dari yang kamuu tauu.</p>
+
+        <!-- Paragraph 3 + Chat Stickers inside the letter -->
+        <p>semoga di umur yang baru ini kamu makin percaya sama diri sendiri, makin berani ngejar apa yang kamu mau. Aku
+          cuma mau bilang, aku sayangg bangett sama kamuu, aku banggaa sama kamuu, dan aku akan selaluu adaa buat kamuuu
+          apapun yang terjadii, makasihh yaa udah jadi bagian penting dalam hidup akuuu, happy birthdayy and i love
+          youuu.</p>
+
+        <div class="signature">— Kaka</div>
+
+        <div class="letter-actions">
+          <button type="button" class="action-pill primary" id="replayConfettiBtn">🎉 Tabur Confetti Lagi</button>
+          <button type="button" class="action-pill liquid-pill" id="closeLetterBtn">Kembali ke Botol ✦</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Zoom Lightbox -->
+  <div class="photo-modal" id="photoModal" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <div class="photo-modal-card">
+      <img id="photoModalImg" src="" alt="Foto kenangan Shakeela">
+      <div class="photo-modal-cap" id="photoModalCap"></div>
+      <button type="button" class="photo-modal-close" id="photoModalClose">Tutup ✦</button>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================
+       LIQUID GLASS SQUIRCLE DISPLACEMENT MAPS
+       ========================================================= */
+    (function buildLiquidGlassMaps() {
+      function createSquircleNormalMap(size, radiusRatio, bezelRatio) {
+        const canvas = document.createElement('canvas');
+        canvas.width = size;
+        canvas.height = size;
+        const ctx = canvas.getContext('2d');
+        const img = ctx.createImageData(size, size);
+        const data = img.data;
+
+        const half = size / 2;
+        const r = radiusRatio * half;
+        const boxHalf = half - r;
+        const bezelPx = bezelRatio * size;
+
+        for (let py = 0; py < size; py++) {
+          for (let px = 0; px < size; px++) {
+            const dx = px + 0.5 - half;
+            const dy = py + 0.5 - half;
+            const ax = Math.abs(dx);
+            const ay = Math.abs(dy);
+
+            const qx = Math.max(ax - boxHalf, 0);
+            const qy = Math.max(ay - boxHalf, 0);
+            const outDist = Math.hypot(qx, qy);
+            const inDist = Math.min(Math.max(ax - boxHalf, ay - boxHalf), 0);
+            const distFromEdge = -(outDist + inDist - r);
+
+            let nx = 0, ny = 0;
+            if (distFromEdge > 0 && distFromEdge < bezelPx) {
+              const t = 1 - distFromEdge / bezelPx;
+              const edgeTaper = Math.min(distFromEdge / 3.5, 1);
+              const mag = Math.sin(t * Math.PI * 0.5) * Math.pow(t, 0.85) * edgeTaper;
+
+              if (outDist > 0.001) {
+                nx = (qx / outDist) * Math.sign(dx);
+                ny = (qy / outDist) * Math.sign(dy);
+              } else if (ax > ay) {
+                nx = Math.sign(dx);
+              } else {
+                ny = Math.sign(dy);
+              }
+              nx *= mag;
+              ny *= mag;
+            }
+
+            const idx = (py * size + px) * 4;
+            data[idx] = Math.round(128 + nx * 127);
+            data[idx + 1] = Math.round(128 + ny * 127);
+            data[idx + 2] = 128;
+            data[idx + 3] = 255;
+          }
+        }
+
+        ctx.putImageData(img, 0, 0);
+        return canvas.toDataURL('image/png');
+      }
+
+      const cardUrl = createSquircleNormalMap(256, 0.22, 0.22);
+      const pillUrl = createSquircleNormalMap(192, 0.44, 0.26);
+
+      document.getElementById('lgMapCard').setAttribute('href', cardUrl);
+      document.getElementById('lgMapPill').setAttribute('href', pillUrl);
+
+      const decodeImg = url => new Promise(res => {
+        const img = new Image();
+        img.onload = img.onerror = res;
+        img.src = url;
+        if (img.decode) img.decode().then(res).catch(res);
+      });
+
+      Promise.all([decodeImg(cardUrl), decodeImg(pillUrl)]).then(() => {
+        document.documentElement.classList.add('lg-ready');
+      });
+    })();
+
+    /* =========================================================
+       POINTER SPECULAR LIGHTING & SPARKLE TRAIL
+       ========================================================= */
+    let lastTrailTime = 0;
+    window.addEventListener('pointermove', e => {
+      document.querySelectorAll('.liquid-glass').forEach(panel => {
+        const rect = panel.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        panel.style.setProperty('--mx', `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+        panel.style.setProperty('--my', `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+        const angle = Math.atan2(e.clientY - (rect.top + rect.height / 2), e.clientX - (rect.left + rect.width / 2)) * (180 / Math.PI) + 90;
+        panel.style.setProperty('--rim-angle', `${angle.toFixed(1)}deg`);
+      });
+
+      const now = performance.now();
+      if (now - lastTrailTime > 70) {
+        lastTrailTime = now;
+        const sp = document.createElement('span');
+        sp.className = 'trail-spark';
+        sp.textContent = Math.random() > 0.35 ? '✦' : '•';
+        sp.style.left = e.clientX + 'px';
+        sp.style.top = e.clientY + 'px';
+        document.body.appendChild(sp);
+        setTimeout(() => sp.remove(), 750);
+      }
+    }, { passive: true });
+
+    /* =========================================================
+       LIGHT SPARKLE ATMOSPHERE
+       ========================================================= */
+    (function initSparkles() {
+      const field = document.getElementById('sparkleField');
+      for (let i = 0; i < 42; i++) {
+        const d = document.createElement('div');
+        d.className = 'sparkle-dot';
+        const size = 2 + Math.random() * 3.2;
+        d.style.width = size + 'px';
+        d.style.height = size + 'px';
+        d.style.left = Math.random() * 100 + 'vw';
+        d.style.top = Math.random() * 100 + 'vh';
+        d.style.animationDelay = (Math.random() * 3).toFixed(2) + 's';
+        d.style.animationDuration = (2.2 + Math.random() * 2.5).toFixed(2) + 's';
+        field.appendChild(d);
+      }
+      for (let i = 0; i < 14; i++) {
+        const s = document.createElement('div');
+        s.className = 'sparkle-star';
+        s.textContent = '✦';
+        s.style.fontSize = (10 + Math.random() * 8).toFixed(0) + 'px';
+        s.style.left = Math.random() * 100 + 'vw';
+        s.style.top = Math.random() * 100 + 'vh';
+        s.style.animationDelay = (Math.random() * 3.5).toFixed(2) + 's';
+        s.style.animationDuration = (2.5 + Math.random() * 2.5).toFixed(2) + 's';
+        field.appendChild(s);
+      }
+    })();
+
+    /* =========================================================
+       TOAST & AUDIO MINI PLAYER
+       ========================================================= */
+    let toastTimer = null;
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2500);
+    }
+
+    const bgm = document.getElementById('bgm');
+    const miniPlayer = document.getElementById('miniPlayer');
+    const playPauseBtn = document.getElementById('playPauseBtn');
+    const islandCover = document.querySelector('.island-cover');
+    const turntable = document.getElementById('turntable');
+    const discScreen = document.getElementById('screen-disc');
+
+    const ICON_PLAY = '<svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><path d="M4.2 2.4v11.2L13.5 8 4.2 2.4z"/></svg>';
+    const ICON_PAUSE = '<svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor"><rect x="3.5" y="2.5" width="3.2" height="11" rx="1"/><rect x="9.3" y="2.5" width="3.2" height="11" rx="1"/></svg>';
+
+    function setPlayerUI(isPlaying) {
+      playPauseBtn.innerHTML = isPlaying ? ICON_PAUSE : ICON_PLAY;
+      islandCover.style.animationPlayState = isPlaying ? 'running' : 'paused';
+      miniPlayer.classList.toggle('playing', isPlaying);
+    }
+
+    playPauseBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      if (bgm.paused) {
+        bgm.play().then(() => setPlayerUI(true)).catch(() => setPlayerUI(false));
+      } else {
+        bgm.pause();
+        setPlayerUI(false);
+      }
+    });
+
+    let discStarted = false;
+    turntable.addEventListener('click', () => {
+      if (discStarted) return;
+      discStarted = true;
+      turntable.classList.add('playing');
+
+      const p = bgm.play();
+      if (p !== undefined) {
+        p.then(() => setPlayerUI(true)).catch(() => setPlayerUI(false));
+      }
+
+      setTimeout(() => {
+        discScreen.classList.add('exit-up');
+        miniPlayer.classList.add('show');
+        document.body.classList.add('unlocked');
+        window.scrollTo({ top: 0, behavior: 'instant' });
+      }, 440);
+    });
+
+    /* =========================================================
+       CAKE WITH 3 TAP-THE-FLAME CANDLES + SCROLL CUE
+       ========================================================= */
+    const flameButtons = document.querySelectorAll('.candle-flame-btn');
+    const candleStatusPill = document.getElementById('candleStatusPill');
+    const scrollCue = document.getElementById('scrollCue');
+    let blownCount = 0;
+
+    const candleToastMsgs = [
+      '1 lilin padam! Make a wish ✦',
+      '2 lilin padam! Terus tiup ya 🌼',
+      '3 lilin padam! Yeay, sekarang scroll ke bawah ya ↓'
+    ];
+
+    flameButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.classList.contains('blown')) return;
+        btn.classList.add('blown');
+        blownCount++;
+        candleStatusPill.textContent = `Lilin Ditiup: ${blownCount} / 3`;
+
+        const burst = document.createElement('span');
+        burst.className = 'candle-burst';
+        burst.textContent = '✦';
+        btn.appendChild(burst);
+        setTimeout(() => burst.remove(), 680);
+
+        toast(candleToastMsgs[blownCount - 1] || '✦');
+
+        if (blownCount === flameButtons.length) {
+          launchConfetti();
+          scrollCue.classList.add('visible');
+        }
+      });
+    });
+
+    /* =========================================================
+       LOVE-WORDS HEART ANIMATION (CANVAS)
+       ========================================================= */
+    (function initLoveHeartCanvas() {
+      const canvas = document.getElementById('loveHeartCanvas');
+      const wrap = document.getElementById('heartCanvasWrap');
+      if (!canvas || !wrap) return;
+      const ctx = canvas.getContext('2d');
+
+      const words = ['I love you', 'sayang', 'cinta', 'ily', 'luv u', 'love', '♡'];
+      const colors = ['#CC7A00', '#E09200', '#B57000', '#F5A600', '#D98200'];
+      const COUNT = 88;
+      const particles = [];
+
+      function heartPoint(t) {
+        const x = 16 * Math.pow(Math.sin(t), 3);
+        const y = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+        return { x, y };
+      }
+
+      for (let i = 0; i < COUNT; i++) {
+        const t = (i / COUNT) * Math.PI * 2 + (Math.random() - 0.5) * 0.14;
+        const h = heartPoint(t);
+        const jitter = 0.86 + Math.random() * 0.28;
+        particles.push({
+          text: words[i % words.length],
+          color: colors[i % colors.length],
+          size: 11 + Math.random() * 6,
+          rot: (Math.random() - 0.5) * 0.45,
+          hx: h.x * jitter,
+          hy: h.y * jitter,
+          sx: (Math.random() - 0.5) * 2.1,
+          sy: (Math.random() - 0.5) * 1.9,
+          x: 0,
+          y: 0,
+          phase: Math.random() * Math.PI * 2
+        });
+      }
+
+      let w = 0, h = 0;
+      function resize() {
+        const rect = wrap.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = rect.width;
+        h = rect.height;
+        canvas.width = Math.round(w * dpr);
+        canvas.height = Math.round(h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      function frame(now) {
+        if (!w || !h) resize();
+        ctx.clearRect(0, 0, w, h);
+
+        // Cycle smoothly between scattered words (0) and assembled pulsing heart (1)
+        const cycle = (now / 1000) % 9.5;
+        let form = 1;
+        if (cycle < 2.2) {
+          form = 0.08;
+        } else if (cycle < 3.6) {
+          form = (cycle - 2.2) / 1.4;
+        } else if (cycle < 8.1) {
+          form = 1;
+        } else {
+          form = 1 - (cycle - 8.1) / 1.4;
+        }
+        const ease = form * form * (3 - 2 * form);
+        const pulse = 1 + 0.045 * Math.sin(now * 0.0042) * ease;
+        const heartScale = (Math.min(w, h) / 40) * pulse;
+        const cx = w / 2;
+        const cy = h / 2 - 8;
+
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          const txHeart = cx + p.hx * heartScale;
+          const tyHeart = cy + p.hy * heartScale;
+          const txScatter = cx + p.sx * (w * 0.45) + Math.sin(now * 0.001 + p.phase) * 16;
+          const tyScatter = cy + p.sy * (h * 0.42) + Math.cos(now * 0.0012 + p.phase) * 14;
+
+          const tx = txScatter + (txHeart - txScatter) * ease;
+          const ty = tyScatter + (tyHeart - tyScatter) * ease;
+
+          if (p.x === 0 && p.y === 0) {
+            p.x = tx;
+            p.y = ty;
+          } else {
+            p.x += (tx - p.x) * 0.085;
+            p.y += (ty - p.y) * 0.085;
+          }
+
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rot * (1 - ease * 0.45));
+          ctx.font = `italic 600 ${p.size.toFixed(1)}px "Playfair Display", Georgia, serif`;
+          ctx.fillStyle = p.color;
+          ctx.shadowColor = 'rgba(255, 210, 50, 0.72)';
+          ctx.shadowBlur = 9;
+          ctx.globalAlpha = 0.65 + 0.35 * ease;
+          ctx.fillText(p.text, 0, 0);
+          ctx.restore();
+        }
+
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    })();
+
+    /* =========================================================
+       BOTTLE -> ENVELOPE -> LETTER MODAL FLOW
+       ========================================================= */
+    const bottleBtn = document.getElementById('bottleBtn');
+    const envelopeModal = document.getElementById('envelopeModal');
+    const envelopeBtn = document.getElementById('envelopeBtn');
+    const letterModal = document.getElementById('letterModal');
+
+    bottleBtn.addEventListener('click', () => {
+      if (bottleBtn.classList.contains('uncorked')) return;
+      bottleBtn.classList.add('uncorked');
+      setTimeout(() => {
+        envelopeModal.classList.add('open');
+      }, 620);
+    });
+
+    envelopeBtn.addEventListener('click', () => {
+      if (envelopeBtn.classList.contains('opened')) return;
+      envelopeBtn.classList.add('opened');
+      setTimeout(() => {
+        envelopeModal.classList.remove('open');
+        letterModal.classList.add('open');
+        launchConfetti();
+      }, 920);
+    });
+
+    document.getElementById('closeLetterBtn').addEventListener('click', () => {
+      letterModal.classList.remove('open');
+      bottleBtn.classList.remove('uncorked');
+      envelopeBtn.classList.remove('opened');
+    });
+
+    letterModal.addEventListener('click', e => {
+      if (e.target === letterModal) {
+        letterModal.classList.remove('open');
+        bottleBtn.classList.remove('uncorked');
+        envelopeBtn.classList.remove('opened');
+      }
+    });
+
+    document.getElementById('replayConfettiBtn').addEventListener('click', () => {
+      launchConfetti();
+      toast('Selamat Ulang Tahun, Shakeela! 🎉💛');
+    });
+
+    /* =========================================================
+       INTERACTIVE FLOATING BALLOONS (CLICK TO POP!)
+       ========================================================= */
+    (function initBalloons() {
+      const layer = document.getElementById('balloonLayer');
+      const palette = [
+        ['#FFF3B0', '#FFD43B'],
+        ['#FFE066', '#FAB005'],
+        ['#FFFDF0', '#FFE066'],
+        ['#FFEC99', '#F5B700']
+      ];
+      const popMsgs = ['Happy Birthday! 💛', 'Make a wish! ✨', 'Cantikk! 🌼', 'Love you! 💛', 'Yeay! 🎉'];
+      const slots = [5, 14, 85, 93];
+
+      function spawnBalloon(leftPct, delaySec) {
+        const [c1, c2] = palette[Math.floor(Math.random() * palette.length)];
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'balloon';
+        b.setAttribute('aria-label', 'Balon ulang tahun, ketuk untuk meletuskan');
+        b.style.left = leftPct + 'vw';
+        b.style.animationDuration = (11 + Math.random() * 6).toFixed(1) + 's';
+        b.style.animationDelay = delaySec + 's';
+        const gid = 'bG' + Math.random().toString(36).slice(2, 7);
+        b.innerHTML = `
+      <svg width="56" height="106" viewBox="0 0 56 106" fill="none">
+        <defs>
+          <radialGradient id="${gid}" cx="35%" cy="30%" r="68%">
+            <stop offset="0%" stop-color="#FFFFFF"/>
+            <stop offset="32%" stop-color="${c1}"/>
+            <stop offset="100%" stop-color="${c2}"/>
+          </radialGradient>
+        </defs>
+        <path d="M28 66 Q22 84 30 104" stroke="#D9A326" stroke-width="1.4" fill="none"/>
+        <ellipse cx="28" cy="32" rx="22" ry="27" fill="url(#${gid})" stroke="rgba(255,255,255,0.8)" stroke-width="1.2"/>
+        <polygon points="24,59 32,59 28,65" fill="${c2}"/>
+        <ellipse cx="20" cy="21" rx="4.5" ry="9" transform="rotate(-22 20 21)" fill="rgba(255,255,255,0.65)"/>
+      </svg>
+    `;
+
+        b.addEventListener('click', e => {
+          if (b.classList.contains('popped')) return;
+          b.classList.add('popped');
+          const label = document.createElement('div');
+          label.className = 'pop-label';
+          label.textContent = popMsgs[Math.floor(Math.random() * popMsgs.length)];
+          label.style.left = e.clientX + 'px';
+          label.style.top = e.clientY + 'px';
+          document.body.appendChild(label);
+          setTimeout(() => label.remove(), 950);
+
+          for (let i = 0; i < 10; i++) {
+            const sp = document.createElement('span');
+            sp.className = 'trail-spark';
+            sp.textContent = i % 2 === 0 ? '✦' : '💛';
+            sp.style.left = (e.clientX + (Math.random() - 0.5) * 44) + 'px';
+            sp.style.top = (e.clientY + (Math.random() - 0.5) * 44) + 'px';
+            document.body.appendChild(sp);
+            setTimeout(() => sp.remove(), 750);
+          }
+
+          setTimeout(() => {
+            b.remove();
+            spawnBalloon(leftPct, 0.5);
+          }, 3200);
+        });
+
+        layer.appendChild(b);
+      }
+
+      slots.forEach((pct, idx) => spawnBalloon(pct, -idx * 2.5));
+    })();
+
+    /* =========================================================
+       PHOTO ZOOM LIGHTBOX (WORKS FOR GALLERY & INLINE LETTER PHOTOS)
+       ========================================================= */
+    const photoModal = document.getElementById('photoModal');
+    const photoModalImg = document.getElementById('photoModalImg');
+    const photoModalCap = document.getElementById('photoModalCap');
+    const photoModalClose = document.getElementById('photoModalClose');
+
+    document.querySelectorAll('.polaroid, .zoomable').forEach(card => {
+      card.addEventListener('click', e => {
+        e.stopPropagation();
+        const img = card.querySelector('img');
+        if (!img) return;
+        photoModalImg.src = img.src;
+        photoModalImg.alt = img.alt;
+        photoModalCap.textContent = card.dataset.cap || '💛';
+        photoModal.classList.add('open');
+      });
+    });
+
+    photoModalClose.addEventListener('click', () => photoModal.classList.remove('open'));
+    photoModal.addEventListener('click', e => {
+      if (e.target === photoModal) photoModal.classList.remove('open');
+    });
+
+    /* =========================================================
+       GOLDEN CONFETTI CELEBRATION
+       ========================================================= */
+    function launchConfetti() {
+      const wrap = document.getElementById('confetti-wrap');
+      wrap.innerHTML = '';
+      const colors = ['#FFD43B', '#F5B700', '#FFF1A8', '#FF9F1C', '#FFFFFF', '#E09F00'];
+      for (let i = 0; i < 85; i++) {
+        const c = document.createElement('div');
+        c.className = 'confetti';
+        const size = Math.random() * 7 + 4.5;
+        c.style.width = size + 'px';
+        c.style.height = (size * 0.45) + 'px';
+        c.style.left = (Math.random() * 100) + 'vw';
+        c.style.background = colors[Math.floor(Math.random() * colors.length)];
+        c.style.animationDuration = (2.2 + Math.random() * 2.4) + 's';
+        c.style.animationDelay = (Math.random() * 0.9) + 's';
+        wrap.appendChild(c);
+        setTimeout(() => c.remove(), 6500);
+      }
+    }
+  </script>
+</body>
+
+</html>
